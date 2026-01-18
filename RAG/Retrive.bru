@@ -1,0 +1,28 @@
+meta {
+  name: Retrive
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://127.0.0.1:8000/debug/retrieve
+  body: json
+  auth: inherit
+}
+
+headers {
+  Content-Type: application/json
+}
+
+body:json {
+  {
+    "question": "Muestra el contenido de lib/main.dart",
+    "filters": {
+      "repo": "mobile-flutter"
+    }
+  }
+}
+
+settings {
+  encodeUrl: false
+}
